@@ -16,9 +16,11 @@ dnf5 install -y tmux
 dnf5 -y copr enable ryanabx/cosmic-epoch
 dnf5 -y install cosmic-desktop
 dnf5 -y copr disable ryanabx/cosmic-epoch
-# Mulvard vpn
-#dnf5 config-manager addrepo --from-repofile=https://repository.mullvad.net/rpm/stable/mullvad.repo
-#dnf5 -y install mullvad-vpn
+
+#terminal 
+dnf5 -y copr enable scottames/ghostty
+dnf5 -y install ghostty
+dnf5 -y copr disable scottames/ghostty
 
 #### Example for enabling a System Unit File
 
